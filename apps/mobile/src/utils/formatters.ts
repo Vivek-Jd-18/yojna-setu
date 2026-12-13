@@ -1,4 +1,4 @@
-import { getIntlLocale, SupportedLanguageCode } from './languages';
+import { getIntlLocale, SupportedLanguageCode } from '../localization/languages';
 
 export function formatCurrencyINR(
   amount: number,
