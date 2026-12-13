@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "YojnaSetu",
+    "slug": "yojnasetu",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F8FAFC"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yojnasetu.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#15803D"
+      },
+      "package": "com.yojnasetu.app"
+    },
+    "plugins": [
+      "expo-localization"
+    ]
+  }
+}

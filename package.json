@@ -1,0 +1,21 @@
+{
+  "name": "yojnasetu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "YojnaSetu - Indian Government Schemes Discovery, Eligibility Checking and Application Assistance Platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:mobile": "npm --workspace=apps/mobile run start",
+    "dev:admin": "npm --workspace=apps/admin run dev",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
