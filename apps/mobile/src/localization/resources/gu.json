@@ -182,5 +182,32 @@
     "lastVerified": "Last verified: {{date}}",
     "shareScheme": "Share Scheme",
     "selfReportedStatusTitle": "My Application Status (Self-Reported)"
+  },
+  "phase10": {
+    "documentToolsTitle": "Document Tools",
+    "privacyNotice": "All document processing happens locally on your device. Files are never uploaded.",
+    "compressImage": "Compress Image",
+    "resizeImage": "Resize Image",
+    "imageToPdf": "Image to PDF",
+    "pdfCompressionUnsupported": "Local PDF compression is not supported on this device. Use Image Compression before converting to PDF.",
+    "selectImage": "Select Image",
+    "shareResult": "Share Output",
+    "clearTemp": "Clear Temporary File",
+    "helpSupportTitle": "Help & Support",
+    "supportDisclaimer": "YojnaSetu is an independent assistance platform, not a government department.",
+    "newRequestTitle": "Ask a Question",
+    "subjectLabel": "Subject",
+    "descriptionLabel": "Describe your question",
+    "submitRequest": "Submit Request",
+    "myRequestsTitle": "My Support Requests",
+    "noRequests": "No support requests yet."
+  },
+  "phase11": {
+    "notificationsTitle": "Notifications",
+    "markAllRead": "Mark All Read",
+    "noNotifications": "You have no notifications yet.",
+    "blogsTitle": "Awareness & Guides",
+    "noBlogs": "No published articles yet.",
+    "contentDisclaimer": "YojnaSetu articles are informational awareness guides, not official government notifications."
   }
 }

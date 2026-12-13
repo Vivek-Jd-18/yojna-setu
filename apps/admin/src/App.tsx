@@ -3,7 +3,9 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AdminAuthProvider, useAdminAuth } from './contexts/AdminAuthContext';
 import { AdminLayout } from './layouts/AdminLayout';
 import { AdminUsersPage } from './pages/AdminUsersPage';
+import { AnalyticsPage } from './pages/AnalyticsPage';
 import { AuditLogsPage } from './pages/AuditLogsPage';
+import { BlogsAdminPage } from './pages/BlogsAdminPage';
 import { CategoriesPage } from './pages/CategoriesPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { DepartmentsPage } from './pages/DepartmentsPage';
@@ -14,6 +16,7 @@ import { ReviewQueuePage } from './pages/ReviewQueuePage';
 import { SchemeDetailPage } from './pages/SchemeDetailPage';
 import { SchemeFormPage } from './pages/SchemeFormPage';
 import { SchemesListPage } from './pages/SchemesListPage';
+import { SupportRequestsPage } from './pages/SupportRequestsPage';
 import { UnauthorizedPage } from './pages/UnauthorizedPage';
 
 function AdminRoutes() {
@@ -58,9 +61,9 @@ function AdminRoutes() {
         <Route path="/rules" element={<EligibilityRulesPage />} />
         <Route path="/translations" element={<PlannedModulePage title="Translations" phase="Phase 6/7" />} />
         <Route path="/users" element={<PlannedModulePage title="Users" phase="Phase 10" />} />
-        <Route path="/support" element={<PlannedModulePage title="Support Requests" phase="Phase 10" />} />
-        <Route path="/content" element={<PlannedModulePage title="Blogs & Announcements" phase="Phase 11" />} />
-        <Route path="/analytics" element={<PlannedModulePage title="Analytics" phase="Phase 11" />} />
+        <Route path="/support" element={<SupportRequestsPage />} />
+        <Route path="/content" element={<BlogsAdminPage />} />
+        <Route path="/analytics" element={<AnalyticsPage />} />
         <Route path="/admin-users" element={<AdminUsersPage />} />
         <Route path="/audit-logs" element={<AuditLogsPage />} />
         <Route path="/settings" element={<PlannedModulePage title="Settings" phase="Phase 11" />} />

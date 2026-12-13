@@ -12,5 +12,9 @@ export type RootStackParamList = {
   SchemeDiscovery: undefined;
   SchemeDetail: { schemeId: string };
   SavedSchemes: undefined;
+  DocumentTools: undefined;
+  HelpSupport: undefined;
+  Notifications: undefined;
+  Blogs: undefined;
   LanguageSettings: undefined;
 };

@@ -3,12 +3,16 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { LoadingIndicator, ScreenContainer } from '../components';
 import { useAuth } from '../contexts/AuthContext';
+import { BlogsScreen } from '../screens/BlogsScreen';
+import { DocumentToolsScreen } from '../screens/DocumentToolsScreen';
 import { EmailVerificationScreen } from '../screens/EmailVerificationScreen';
 import { ForgotPasswordScreen } from '../screens/ForgotPasswordScreen';
+import { HelpSupportScreen } from '../screens/HelpSupportScreen';
 import { HomeDashboardScreen } from '../screens/HomeDashboardScreen';
 import { LanguageSelectionScreen } from '../screens/LanguageSelectionScreen';
 import { LanguageSettingsScreen } from '../screens/LanguageSettingsScreen';
 import { LoginScreen } from '../screens/LoginScreen';
+import { NotificationsScreen } from '../screens/NotificationsScreen';
 import { OnboardingScreen } from '../screens/OnboardingScreen';
 import { OtpVerificationScreen } from '../screens/OtpVerificationScreen';
 import { RegisterScreen } from '../screens/RegisterScreen';
@@ -54,6 +58,10 @@ export function RootNavigator() {
             <Stack.Screen name="SchemeDiscovery" component={SchemeDiscoveryScreen} />
             <Stack.Screen name="SchemeDetail" component={SchemeDetailScreen} />
             <Stack.Screen name="SavedSchemes" component={SavedSchemesScreen} />
+            <Stack.Screen name="DocumentTools" component={DocumentToolsScreen} />
+            <Stack.Screen name="HelpSupport" component={HelpSupportScreen} />
+            <Stack.Screen name="Notifications" component={NotificationsScreen} />
+            <Stack.Screen name="Blogs" component={BlogsScreen} />
             <Stack.Screen name="LanguageSettings" component={LanguageSettingsScreen} />
           </>
         ) : (
